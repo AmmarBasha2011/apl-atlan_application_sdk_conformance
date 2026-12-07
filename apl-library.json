@@ -1,0 +1,20 @@
+{
+  "name": "atlan_application_sdk_conformance",
+  "package": "atlan-application-sdk-conformance",
+  "version": "1.0.0",
+  "title": "مكتبة atlan_application_sdk_conformance — مكتبة conformance للغة APL للغة APL",
+  "description": "مكتبة conformance للغة APL. كلمات عربية للغة APL تلف حزمة conformance.",
+  "entry": "atlan_application_sdk_conformance_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "atlan-application-sdk-conformance"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "atlan_application_sdk_conformance"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-atlan_application_sdk_conformance"
+}
